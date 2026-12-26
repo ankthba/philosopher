@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/raw/
+data/raw_extra/
+data/*.txt
+data/*.bin
+data/qa_train.jsonl
+data/qa_valid.jsonl
+checkpoints/
+logs/
+.DS_Store
